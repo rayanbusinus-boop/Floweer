@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>عرض مقترح · ورش إنعام</title>
+<meta name="claude:search" content="نسخة عرض مقترحة لموقع ورش ورد: فيديوهات وصور الورش السابقة، ورشة قادمة افتراضية، حجز مع إثبات تحويل، إضافة ذكريات بعد الورشة، ولوحة إدارة تجريبية. واجهة عربية للموبايل.">
+<meta name="robots" content="noindex">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f1ea;--card:#fffcf8;--ink:#2b1d19;--mute:#85716a;--wine:#6e1f2f;--line:#e8dccf;--blush:#f1ded9;--sage:#3f6b5e}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"IBM Plex Sans Arabic",Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8;padding-bottom:92px}
+h1,h2,h3{font-family:"El Messiri",Tahoma,serif;line-height:1.35}
+h2{font-size:1.65rem;margin-bottom:4px}
+h3{font-size:1.2rem}
+a{color:inherit;text-decoration:none}
+img,video{display:block;max-width:100%}
+.note{background:var(--ink);color:#f7f1ea;font-size:.76rem;text-align:center;padding:5px 10px}
+.w{width:min(960px,100% - 32px);margin-inline:auto}
+header{position:sticky;top:0;z-index:4;background:var(--bg);display:flex;justify-content:space-between;align-items:center;padding:10px 0}
+.logo{display:flex;align-items:center;gap:8px}.logo img{width:38px;height:38px;border-radius:50%}
+.logo{font-family:"El Messiri",serif;font-size:1.35rem;color:var(--wine);font-weight:700}
+header nav{display:flex;gap:16px;font-size:.9rem;color:var(--mute)}
+section{margin-top:44px}
+.mute{color:var(--mute);font-size:.92rem}
+.view{display:none}.view.on{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.hero{position:relative;height:min(76vh,640px);min-height:440px;border-radius:26px;overflow:hidden;background:#3a2a25}
+.hero video{width:100%;height:100%;object-fit:cover}
+.hero .t{position:absolute;inset:auto 0 0;padding:90px 22px 22px;background:linear-gradient(transparent,rgba(30,12,10,.82));color:#fff}
+.hero h1{font-size:clamp(2rem,8vw,3.4rem)}
+.sound{position:absolute;top:14px;left:14px;border:0;border-radius:30px;padding:6px 14px;background:rgba(0,0,0,.5);color:#fff;font:inherit;font-size:.85rem;cursor:pointer}
+.btn{display:inline-block;border:1.5px solid var(--wine);background:var(--wine);color:#fff;border-radius:40px;padding:11px 26px;font:600 1rem "IBM Plex Sans Arabic",Tahoma;cursor:pointer;text-align:center}
+.btn.ghost{background:transparent;color:var(--wine)}
+.btn.block{display:block;width:100%;margin-top:14px}
+.shop{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));margin-top:16px}
+.past{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#ccb}
+.past img{width:100%;height:100%;object-fit:cover;transition:transform .6s}
+.past:hover img{transform:scale(1.04)}
+.past div{position:absolute;inset:auto 0 0;padding:70px 18px 16px;background:linear-gradient(transparent,rgba(30,12,10,.85));color:#fff}
+.past small{opacity:.85}
+.next{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));background:var(--card);border:1px solid var(--line);border-radius:24px;overflow:hidden;margin-top:16px}
+.next>img{width:100%;height:100%;max-height:420px;object-fit:cover}
+.next>div{padding:22px}
+.tag{display:inline-block;font-size:.72rem;border:1px dashed currentColor;border-radius:20px;padding:0 9px;color:var(--sage);vertical-align:middle;line-height:1.7}
+dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:14px 0}
+dt{color:var(--mute)}dd{font-weight:600}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;margin-top:14px}
+.quote{flex:0 0 min(300px,82%);min-width:0;scroll-snap-align:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.quote p{font-family:"El Messiri",serif;font-size:1.1rem}
+.quote small{color:var(--mute);display:block;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px;margin-top:14px}
+.grid button{border:0;padding:0;cursor:zoom-in;border-radius:14px;overflow:hidden;aspect-ratio:4/5;background:#ddd}
+.grid img{width:100%;height:100%;object-fit:cover}
+.clip{width:min(380px,100%);margin:18px auto 0;border-radius:22px;background:#000;aspect-ratio:9/16;object-fit:cover}
+.mem{display:flex;gap:11px;padding:14px 0;border-bottom:1px solid var(--line)}
+.mem .av{width:40px;height:40px;flex:none;border-radius:50%;background:var(--blush);color:var(--wine);display:grid;place-items:center;font-weight:600}
+.mem b{font-size:.85rem}.mem p{margin:2px 0}
+.mem img{width:110px;height:138px;border-radius:12px;object-fit:cover;margin-top:6px;cursor:zoom-in}
+.mems{max-width:620px;margin-top:8px}
+.back{display:inline-block;color:var(--mute);margin:4px 0 10px;font-size:.92rem}
+.box{max-width:520px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px}
+label{display:block;font-weight:600;margin-top:14px;font-size:.94rem}
+input,textarea,select{width:100%;font:inherit;padding:11px 14px;border:1.5px solid var(--line);border-radius:14px;background:var(--bg);color:var(--ink);margin-top:4px}
+input[type=radio]{width:auto;margin:0}
+.opt{display:flex;gap:10px;align-items:center;border:1.5px solid var(--line);border-radius:14px;padding:11px 14px;margin-top:8px;font-weight:400;cursor:pointer}
+.opt:has(:checked){border-color:var(--wine);background:var(--blush)}
+.opt input{accent-color:var(--wine)}
+.status{background:var(--blush);border-radius:18px;padding:18px;text-align:center}
+.thumb{max-height:180px;border-radius:12px;margin-top:10px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.row button{font:inherit;font-size:.85rem;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);border-radius:30px;padding:5px 14px;cursor:pointer}
+.row button.on{background:var(--wine);border-color:var(--wine);color:#fff}
+.item{border-top:1px solid var(--line);padding:14px 0}
+.bar{position:fixed;inset:auto 0 0;background:rgba(255,252,248,.95);border-top:1px solid var(--line);backdrop-filter:blur(8px);padding:10px 0;z-index:5}
+.bar .w{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.bar.off{display:none}
+#light{position:fixed;inset:0;background:rgba(15,6,5,.93);display:none;place-items:center;z-index:10;cursor:zoom-out;padding:16px}
+#light img{max-height:92vh;border-radius:12px}
+footer{margin-top:56px;border-top:1px solid var(--line);padding:22px 0;text-align:center;color:var(--mute);font-size:.88rem}
+footer a{text-decoration:underline}
+</style>
+</head>
+<body>
+<div class="note">نسخة عرض مقترحة، مش الموقع الرسمي · اللي عليه «مثال» افتراضي ولا يوجد حجز حقيقي</div>
+<header class="w"><a class="logo" href="#home"><img src="media/me.jpg" alt="صورة إنعام">ورش إنعام</a><nav><a href="#home">الأجواء</a><a href="#winter">الورشة الجاية</a></nav></header>
+
+<main class="w">
+<!-- الرئيسية -->
+<div class="view" id="home">
+  <div class="hero">
+    <video id="heroV" src="media/mays.mp4" poster="media/mays-04.jpg" autoplay muted playsinline preload="metadata"></video>
+    <button class="sound" id="snd">تشغيل الصوت</button>
+    <div class="t"><h1>عيشي الجو قبل ما تجي</h1><p>ورش ورد في مصراتة، تنسّقي فيها بإيديك وتروّحي بذكرى.</p></div>
+  </div>
+
+  <section>
+    <h2>ورشنا اللي فاتت</h2><p class="mute">ادخلي على الورشة: فيديو، صور، وشن قالوا البنات</p>
+    <div class="shop">
+      <a class="past" href="#mays"><img src="media/mays-01.jpg" alt="طاولات ورشة مايز كافيه"><div><h3>ورشة فنية في May's Café</h3><small>ديسمبر 2026</small></div></a>
+      <a class="past" href="#gazelle"><img src="media/gazelle-01.jpg" alt="طاولات ورشة الغزالة"><div><h3>ورشة الغزالة الخريفية</h3><small>Espresso Lab · نوفمبر 2026</small></div></a>
+    </div>
+  </section>
+
+  <section>
+    <h2>شن قالوا</h2><p class="mute">من تعليقات المتابعين على إنستغرام</p>
+    <div class="strip">
+      <div class="quote"><p>تنسيق تصوير فعاليات وتفاصيل الورشة كلها 10000/10 🤎</p><small>على ورشة الغزالة</small></div>
+      <div class="quote"><p>كل مرة فكرة احلا 💕💕💕</p><small>على فيديو ورشة May's</small></div>
+      <div class="quote"><p>الله ع تفاصيل التفاصيل واااو كالعادة</p><small>على ورشة الغزالة</small></div>
+      <div class="quote"><p>مبدعه ومميزه🥹💖💖</p><small>على ورشة May's</small></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>الورشة الجاية <span class="tag">مثال</span></h2>
+    <div class="next">
+      <img src="media/mays-12.jpg" alt="تنسيق ورد بأيدي المشاركات">
+      <div>
+        <h3>ورشة ورد الشتاء</h3>
+        <dl><dt>الموعد</dt><dd>السبت 9 يناير 2027، 4:00 م</dd><dt>المكان</dt><dd>كافيه في وسط مصراتة</dd><dt>السعر</dt><dd>250 د.ل</dd><dt>المقاعد</dt><dd>باقي 5 من 12</dd></dl>
+        <a class="btn block" href="#winter">التفاصيل والحجز</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<!-- ورشة مايز -->
+<div class="view" id="mays">
+  <a class="back" href="#home">→ الرئيسية</a>
+  <h2>ورشة فنية في May's Café</h2>
+  <p>«الفكرة الي ليها هلبا نحاول نديرها واخيراً شدت 🥹 ورشة فنية ف مكان ملئ بالفن 😍🌷»</p><p class="mute">من كلام إنعام على المنشور · ديسمبر 2026</p>
+  <video class="clip" src="media/mays.mp4" poster="media/mays-03.jpg" controls playsinline preload="metadata"></video>
+  <section><h3>صور الورشة</h3><div class="grid" data-g="mays:01,03,04,05,07,08,10,11,12"></div></section>
+  <section><h3>شن قالوا البنات</h3><div class="mems" data-m="mays"></div><a class="btn ghost block" href="#memory">جرّبي شن يصير لما تمسحي QR</a></section>
+</div>
+
+<!-- ورشة الغزالة -->
+<div class="view" id="gazelle">
+  <a class="back" href="#home">→ الرئيسية</a>
+  <h2>ورشة الغزالة الخريفية</h2>
+  <p>«ورشة اليوم بترند الغزالة واجواء خريفية 🍂🦌🥹»</p><p class="mute">Espresso Lab · هدايا من Roncey · نوفمبر 2026</p>
+  <video class="clip" src="media/gazelle.mp4" poster="media/gazelle-05.jpg" controls playsinline preload="metadata"></video>
+  <section><h3>صور الورشة</h3><div class="grid" data-g="gazelle:01,03,04,05,06,07,09,10,11,12"></div></section>
+  <section><h3>شن قالوا البنات</h3><div class="mems" data-m="gazelle"></div></section>
+</div>
+
+<!-- الورشة القادمة -->
+<div class="view" id="winter">
+  <a class="back" href="#home">→ الرئيسية</a>
+  <div class="next">
+    <img src="media/mays-08.jpg" alt="مشاركة تنسق الورد">
+    <div>
+      <h2>ورشة ورد الشتاء <span class="tag">مثال</span></h2>
+      <p>تنسيق ورد على لوحة، تلوين المزهرية بإيدك، وجلسة دافية بألوان الشتاء.</p>
+      <dl><dt>الموعد</dt><dd>السبت 9 يناير 2027، 4:00 إلى 6:30 م</dd><dt>المكان</dt><dd>كافيه في وسط مصراتة</dd><dt>السعر</dt><dd>250 د.ل</dd><dt>العربون</dt><dd>100 د.ل</dd><dt>المقاعد</dt><dd>باقي 5 من 12</dd></dl>
+      <a class="btn block" href="#book">احجزي مكانك</a>
+    </div>
+  </div>
+  <section><h3>السعر يشمل</h3><p>الورد والأدوات، المزهرية واللوحة، الضيافة، هدية بسيطة، وصور من الورشة.</p></section>
+  <section><h3>برنامج اليوم</h3><p>استقبال وضيافة ← تلوين المزهرية ← تنسيق الورد خطوة بخطوة ← تصوير وتوزيع الهدايا.</p></section>
+  <section><h3>العربون والإلغاء</h3><p class="mute">العربون يترجع لو انلغت الورشة. لو ما تقدريش تجي، تقدري تعطي مقعدك لصاحبتك.</p></section>
+</div>
+
+<!-- الحجز -->
+<div class="view" id="book">
+  <a class="back" href="#winter">→ الورشة</a>
+  <div class="box">
+    <form id="f1">
+      <h2>بياناتك</h2><p class="mute">الخطوة 1 من 2 · ورشة ورد الشتاء</p>
+      <label>الاسم<input id="nm" required></label>
+      <label>رقم الواتساب<input id="ph" type="tel" inputmode="tel" dir="ltr" placeholder="09X XXXXXXX" required></label>
+      <label>عدد المقاعد<select id="st"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
+      <label>التصوير</label><p class="mute">خيار واحد لكل الحجز، اختاري اللي يريحكن كلكن</p>
+      <label class="opt"><input type="radio" name="cam" value="ما تصورونيش" required>ما تصورونيش</label>
+      <label class="opt"><input type="radio" name="cam" value="إيدي وباقتي بس">إيدي وباقتي بس</label>
+      <label class="opt"><input type="radio" name="cam" value="عادي نظهر">عادي نظهر</label>
+      <button class="btn block">التالي: التحويل</button>
+    </form>
+    <form id="f2" hidden>
+      <h2>التحويل</h2><p class="mute">الخطوة 2 من 2</p>
+      <label class="opt"><input type="radio" name="amt" value="dep" checked><span id="dep">العربون</span></label>
+      <label class="opt"><input type="radio" name="amt" value="full"><span id="full">المبلغ كامل</span></label>
+      <label>طريقة التحويل<select id="way"><option>تحويل مصرفي</option><option>خدمة دفع محلية</option></select></label>
+      <p class="mute">اسم صاحبة الحساب ورقمه يظهروا هنا لما تضيفهم إنعام. ما تحوّليش شي من هذي النسخة.</p>
+      <label>صورة إثبات التحويل<input type="file" id="proof" accept="image/*"></label>
+      <img id="prev" class="thumb" alt="" hidden>
+      <button class="btn block" value="now">ابعتي الحجز</button>
+      <button class="btn ghost block" value="later" formnovalidate>نحوّل بعدين</button>
+      <p class="mute" id="need" role="alert"></p>
+    </form>
+  </div>
+</div>
+
+<!-- حالة الحجز -->
+<div class="view" id="status"><div class="box">
+  <h2>حجزي</h2>
+  <div class="status" id="sbox"></div>
+  <dl id="sdl"></dl>
+  <p class="mute">في الموقع الحقيقي يوصلك رابط خاص وتأكيد على الواتساب.</p>
+  <a class="btn block" href="#admin">شوفي كيف يوصل لإنعام</a>
+  <a class="btn ghost block" href="#home">الرئيسية</a>
+</div></div>
+
+<!-- ذكرى من QR -->
+<div class="view" id="memory"><div class="box">
+  <h2>شاركينا ذكرى</h2><p class="mute">هذي الصفحة تفتح لما تمسحي QR الورشة على الطاولة</p>
+  <form id="f3">
+    <label>صورتك<input type="file" id="mfile" accept="image/*"></label>
+    <img id="mprev" class="thumb" alt="" hidden>
+    <label>تعليقك<textarea id="mtext" rows="3" required></textarea></label>
+    <label>اسمك (اختياري)<input id="mname"></label>
+    <button class="btn block">ابعتي</button>
+  </form>
+  <div class="status" id="mok" hidden style="margin-top:14px">وصلت 🤎 تظهر بعد مراجعة إنعام. <a href="#admin"><u>شوفي المراجعة</u></a></div>
+</div></div>
+
+<!-- لوحة إنعام -->
+<div class="view" id="admin"><div class="box">
+  <h2>لوحة إنعام <span class="tag">معاينة</span></h2><p class="mute">في الموقع الحقيقي تكون بتسجيل دخول</p>
+  <section style="margin-top:18px"><h3>التحويلات</h3><div id="trs"></div></section>
+  <section style="margin-top:24px"><h3>صور وتعليقات تستنى المراجعة</h3><div id="rev"></div></section>
+</div></div>
+
+<footer>
+  <a href="https://www.instagram.com/enaam.jom/" target="_blank" rel="noopener">@enaam.jom</a> · <a href="#admin">معاينة لوحة الإدارة</a><br>
+  تصميم مقترح: اسم الخدمة
+</footer>
+</main>
+
+<div class="bar" id="bar"><div class="w"><div><b>ورشة ورد الشتاء</b><br><span class="mute">9 يناير · باقي 5 مقاعد (مثال)</span></div><a class="btn" href="#book">احجزي</a></div></div>
+<div id="light"><img alt=""></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, text, cls) => { const e = document.createElement(tag); if(text) e.textContent = text; if(cls) e.className = cls; return e; };
+
+// معرض الصور
+document.querySelectorAll("[data-g]").forEach(g => {
+  const [p, list] = g.dataset.g.split(":");
+  list.split(",").forEach(n => {
+    const b = el("button"); b.type = "button"; b.setAttribute("aria-label","تكبير الصورة");
+    const i = el("img"); i.src = `media/${p}-${n}.jpg`; i.loading = "lazy"; i.alt = "من أجواء الورشة";
+    b.append(i); b.onclick = () => { $("#light img").src = i.src; $("#light").style.display = "grid"; };
+    g.append(b);
+  });
+});
+$("#light").onclick = () => $("#light").style.display = "none";
+addEventListener("keydown", e => { if(e.key === "Escape") $("#light").style.display = "none"; });
+
+// ذكريات (أمثلة)
+function memory(w, src, text, who, sample, insta){
+  const c = el("div", "", "mem"), body = el("div");
+  const head = el("div"); head.append(el("b", who + " "), el("span", sample ? "مثال" : insta ? "من إنستغرام" : "من الورشة", "tag"));
+  body.append(head, el("p", text));
+  if(src){ const i = el("img"); i.src = src; i.alt = "صورة مع التعليق"; i.loading = "lazy"; i.onclick = () => { $("#light img").src = src; $("#light").style.display = "grid"; }; body.append(i); }
+  c.append(el("span", who.slice(0,1), "av"), body); $(`[data-m="${w}"]`).prepend(c);
+}
+[["mays","تحفة المكان"],["mays","افكار حلوة احسنتي التفكير ⭐"],["mays","الكريتف كذا كذا يا صاحبتي 👏🏻🪄"],["gazelle","كالعادة مفيش غير الابداع 🙌🤎"],["gazelle","الله ع تفاصيل التفاصيل واااو كالعادة"],["gazelle","تنسيق تصوير فعاليات وتفاصيل الورشة كلها 10000/10 🤎"]]
+  .forEach(([w,t]) => memory(w, "", t, "متابعة", false, true));
+memory("mays","media/mays-11.jpg","أول مرة ننسق ورد وطلعت أحلى مما توقعت، اللوحة توا معلقة في داري 🥹","وحدة من البنات",true);
+memory("mays","media/mays-07.jpg","التلوين لحاله فصلني عن الدنيا، والمكان يجنن.","وحدة من البنات",true);
+memory("mays","media/mays-10.jpg","جيت بروحي وروّحت بصاحبات جدد 🤎","وحدة من البنات",true);
+memory("gazelle","media/gazelle-10.jpg","ميدالية الغزالة ما فارقتش شنطتي من يومها 🦌","وحدة من البنات",true);
+memory("gazelle","media/gazelle-12.jpg","الطاولة كانت مليانة ورد والضحك ما وقفش.","وحدة من البنات",true);
+memory("gazelle","media/gazelle-07.jpg","الهدية كانت مفاجأة حلوة واجد 😍","وحدة من البنات",true);
+
+// الفيديو الرئيسي: لقطات الورشتين ورا بعض
+const reel = ["media/mays.mp4","media/gazelle.mp4"]; let ri = 0;
+$("#heroV").onended = () => { const v = $("#heroV"); ri = (ri+1) % reel.length; v.src = reel[ri]; v.play().catch(()=>{}); };
+$("#snd").onclick = () => { const v = $("#heroV"); v.muted = !v.muted; v.play(); $("#snd").textContent = v.muted ? "تشغيل الصوت" : "كتم الصوت"; };
+
+// التنقل
+function route(){
+  let h = location.hash.slice(1); if(!$(`.view#${CSS.escape(h || "home")}`)) h = "home"; h = h || "home";
+  if(h === "home"){ let d = "a.html"; try{ d = sessionStorage.getItem("dir") || d; }catch(e){} location.replace(d); return; }
+  document.querySelectorAll(".view").forEach(v => v.classList.toggle("on", v.id === h));
+  document.querySelectorAll("video").forEach(v => { if(v.id !== "heroV") v.pause(); });
+  h === "home" ? $("#heroV").play().catch(()=>{}) : $("#heroV").pause();
+  $("#bar").classList.toggle("off", !["home","mays","gazelle"].includes(h));
+  if(h === "admin") drawAdmin();
+  if(h === "status") drawStatus();
+  if(h === "book"){ $("#f1").hidden = false; $("#f2").hidden = true; }
+  scrollTo(0,0);
+}
+addEventListener("hashchange", route);
+const go = h => location.hash = h;
+
+// الحجز
+const bookings = [
+  {name:"حجز تجريبي أ", seats:1, amount:"100 د.ل", proof:"sample", state:""},
+  {name:"حجز تجريبي ب", seats:2, amount:"500 د.ل", proof:"sample", state:"مدفوع كامل"}
+];
+let mine = null, proofURL = "";
+$("#f1").onsubmit = e => {
+  e.preventDefault();
+  const n = +$("#st").value;
+  $("#dep").textContent = `العربون: ${100*n} د.ل`;
+  $("#full").textContent = `المبلغ كامل: ${250*n} د.ل`;
+  $("#f1").hidden = true; $("#f2").hidden = false; scrollTo(0,0);
+};
+function preview(input, img, set){
+  input.onchange = () => { const f = input.files[0]; const u = f ? URL.createObjectURL(f) : ""; img.hidden = !u; if(u) img.src = u; set(u); };
+}
+preview($("#proof"), $("#prev"), u => proofURL = u);
+$("#f2").onsubmit = e => {
+  e.preventDefault();
+  const later = e.submitter && e.submitter.value === "later";
+  if(!later && !proofURL){ $("#need").textContent = "ارفعي صورة الإثبات، أو اختاري «نحوّل بعدين»."; return; }
+  $("#need").textContent = "";
+  const n = +$("#st").value, full = document.querySelector('[name=amt]:checked').value === "full";
+  mine = {name:$("#nm").value, seats:n, amount:`${(full?250:100)*n} د.ل`, proof: later ? "" : proofURL, state:"", cam:document.querySelector('[name=cam]:checked').value, way:$("#way").value};
+  bookings.unshift(mine); go("status");
+};
+function drawStatus(){
+  const b = $("#sbox"), d = $("#sdl"); d.textContent = "";
+  if(!mine){ b.textContent = "ما فيش حجز توا. ابدي من صفحة الورشة."; return; }
+  b.textContent = mine.state === "مدفوع كامل" ? "مؤكد: المبلغ كامل وصل 🤎"
+    : mine.state === "عربون" ? "مؤكد: العربون وصل، والباقي يوم الورشة"
+    : mine.state === "ما وصلش" ? "التحويل ما وصلش، راجعيه وابعتي الإثبات"
+    : mine.proof ? "حجزك في انتظار مراجعة التحويل" : "محجوز مؤقتاً، في انتظار تحويلك";
+  [["الورشة","ورد الشتاء (مثال)"],["الاسم",mine.name],["المقاعد",mine.seats],["المبلغ",mine.amount],["التحويل",mine.way],["التصوير",mine.cam]].forEach(([k,v]) => d.append(el("dt",k), el("dd",String(v))));
+}
+
+// اللوحة
+const pending = [];
+function drawAdmin(){
+  const t = $("#trs"); t.textContent = "";
+  bookings.forEach(x => {
+    const i = el("div","","item");
+    i.append(el("b", x.name), el("div", `المقاعد: ${x.seats} · المبلغ: ${x.amount}`, "mute"));
+    if(x.proof === "sample") i.append(el("div","إثبات مرفق (تجريبي)","mute"));
+    else if(x.proof){ const im = el("img","","thumb"); im.src = x.proof; im.alt = "إثبات التحويل"; i.append(im); }
+    else i.append(el("div","ما رفعتش إثبات","mute"));
+    const r = el("div","","row");
+    ["مدفوع كامل","عربون","ما وصلش"].forEach(s => {
+      const b = el("button", s, x.state === s ? "on" : ""); b.type = "button";
+      b.onclick = () => { x.state = s; drawAdmin(); };
+      r.append(b);
+    });
+    i.append(r); t.append(i);
+  });
+  const v = $("#rev"); v.textContent = "";
+  if(!pending.length){ v.append(el("p","ما فيش شي يستنى. جرّبي تبعتي ذكرى من صفحة QR.","mute")); return; }
+  pending.forEach((m, k) => {
+    const i = el("div","","item");
+    if(m.src){ const im = el("img","","thumb"); im.src = m.src; im.alt = ""; i.append(im); }
+    i.append(el("p", m.text), el("div", m.who, "mute"));
+    const r = el("div","","row"), ok = el("button","انشري"), no = el("button","ارفضي");
+    ok.onclick = () => { memory("mays", m.src, m.text, m.who, false); pending.splice(k,1); drawAdmin(); };
+    no.onclick = () => { pending.splice(k,1); drawAdmin(); };
+    r.append(ok, no); i.append(r); v.append(i);
+  });
+}
+let mURL = "";
+preview($("#mfile"), $("#mprev"), u => mURL = u);
+$("#f3").onsubmit = e => {
+  e.preventDefault();
+  pending.push({src:mURL, text:$("#mtext").value, who:$("#mname").value || "وحدة من البنات"});
+  $("#f3").reset(); mURL = ""; $("#mprev").hidden = true; $("#mok").hidden = false;
+};
+route();
+</script>
+</body>
+</html>
